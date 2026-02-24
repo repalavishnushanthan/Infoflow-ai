@@ -1,0 +1,280 @@
+IT SUPPORT GUIDE & POLICIES
+============================
+
+1. PASSWORD & ACCOUNT MANAGEMENT
+--------------------------------
+Password Requirements:
+- Minimum 12 characters in length
+- Must include uppercase, lowercase, numbers, and special characters
+- Change password every 90 days
+- Cannot reuse last 5 passwords
+
+Password Reset Procedure:
+- Visit the IT Help Portal: https://ithelp.company.com
+- Click "Forgot Password"
+- Verify identity with security questions
+- Temporary password will be sent to registered email
+- Change temporary password on first login
+- If unable to reset, contact IT Support at support@company.com or ext. 5000
+
+Account Lockout:
+- 5 failed login attempts will lock account
+- Account remains locked for 30 minutes
+- Can be unlocked immediately by IT Support
+- Repeated lockouts may indicate security breach
+
+2. VPN ACCESS
+-------------
+VPN Requirements:
+- Required for all remote work
+- Available 24/7 for authorized employees
+- Single VPN client per user account
+- Simultaneous connections from multiple locations not permitted
+
+VPN Setup:
+1. Download VPN client from IT Portal
+2. Submit access request with manager approval
+3. IT Support will configure your VPN credentials
+4. Download configuration file and import into VPN client
+5. Contact support@company.com if issues persist
+
+Security Guidelines:
+- Keep VPN client updated with latest patches
+- Disconnect VPN when not actively working
+- Do not share VPN credentials with others
+- Report unauthorized VPN access immediately
+- VPN logs are monitored for security threats
+
+Connection Limits:
+- Remote work limited to approved locations
+- Home VPN access requires additional authentication
+- Corporate network access from public WiFi requires VPN + 2FA
+- VPN disconnection will log you out of remote systems
+
+3. EMAIL & COMMUNICATION
+------------------------
+Email Access:
+- Web: https://mail.company.com
+- IMAP/POP3 available for desktop clients
+- Settings: imap.company.com (port 993, SSL)
+- Maximum mailbox size: 50 GB
+- Archive old emails to reduce storage
+
+Email Security:
+- Do not forward sensitive company information externally
+- Verify sender before clicking suspicious links
+- Report phishing emails to security@company.com
+- Encrypted email available for confidential communications
+- Email retention policy: 7 years
+
+Spam & Phishing:
+- Use "Report as Spam" button for unsolicited emails
+- Never click links from unknown senders
+- Do not download attachments unless expected
+- IT Security monitors for threats continuously
+
+4. HARDWARE & DEVICES
+---------------------
+Device Allocation:
+- Laptop: All remote workers receive company laptop
+- Monitor: Available upon request for home office
+- Keyboard/Mouse: Ergonomic peripherals available
+- Phone: Mobile device issued to authorized staff
+
+Device Security:
+- Full disk encryption mandatory on all devices
+- BitLocker (Windows) or FileVault (Mac) required
+- Password protection required on all devices
+- Auto-lock after 15 minutes of inactivity
+- Lost/stolen devices must be reported immediately
+
+Laptop Replacement:
+- Every 3 years under standard replacement cycle
+- Earlier replacement available for technical issues
+- Submit request via IT Portal with manager approval
+- Data backup performed before device decommissioning
+
+Personal Devices:
+- Personal laptops not permitted for company work
+- BYOD (Bring Your Own Device) policy under review
+- Mobile devices require MDM (Mobile Device Management) enrollment
+- Compliance violations may result in access revocation
+
+5. SOFTWARE & LICENSES
+----------------------
+Approved Software:
+- Microsoft Office 365 (all employees)
+- Adobe Creative Suite (design teams only)
+- JetBrains IDEs (developers)
+- Slack (communication)
+- Request additional software via IT Portal
+
+Software Installation:
+- Standard user accounts cannot install software
+- Submit software request with business justification
+- Approval required from manager and IT Security
+- Installation performed by IT Support
+- Unauthorized software will be removed
+
+License Compliance:
+- All software must be properly licensed
+- Unlicensed software will be deactivated
+- License audits conducted quarterly
+- Non-compliance may result in disciplinary action
+- Report unlicensed software to it-compliance@company.com
+
+6. NETWORK & INTERNET USAGE
+---------------------------
+Acceptable Use:
+- Business purposes only during work hours
+- Limited personal use acceptable (lunch breaks, etc.)
+- Streaming services blocked during work hours
+- Social media access limited to breaks
+- Shopping sites blocked (except during lunch)
+
+Prohibited Activities:
+- Downloading copyrighted content
+- Accessing adult content
+- Distributing malware or viruses
+- Hacking or unauthorized network access
+- Using network for personal business
+
+Bandwidth Management:
+- Peak hours: 9 AM - 5 PM with 10 Mbps limit per user
+- Off-peak: unlimited bandwidth
+- Large file transfers scheduled during off-peak hours
+- Peer-to-peer (P2P) applications strictly prohibited
+
+7. DATA SECURITY & BACKUP
+--------------------------
+Data Classification:
+- Public: Can be shared externally
+- Internal: For company use only
+- Confidential: Restricted to authorized personnel
+- Restricted: CEO/Executive level only
+
+Data Handling:
+- Never store passwords in plain text
+- Use company password manager (provided)
+- Confidential files encrypted with AES-256
+- Cloud storage limited to company platforms only
+- Portable storage devices require encryption
+
+Backup Policy:
+- Daily automated backups for all company data
+- Backup retention: 30 days
+- Test recoveries performed monthly
+- Users responsible for backing up personal files
+- Cloud backup: OneDrive (1 TB per user)
+
+File Deletion:
+- Deleted files remain in recycle bin for 30 days
+- Permanent deletion available upon request
+- IT Support can recover files up to 1 year old
+- GDPR compliance applies for personal data
+
+8. SECURITY THREATS & MALWARE
+----------------------------
+Antivirus Protection:
+- Windows Defender (Windows devices)
+- Bitdefender (alternative for high-security needs)
+- Real-time protection enabled on all devices
+- Virus definitions updated hourly
+- Monthly full system scans mandatory
+
+Suspicious Activity:
+- Report unusual system behavior immediately
+- Slow performance may indicate infection
+- Unexpected pop-ups should be reported
+- Suspicious emails: forward to security@company.com
+- Do not attempt to remove malware yourself
+
+Incident Response:
+- Isolate infected device from network immediately
+- Contact IT Support: ext. 5000 or support@company.com
+- Do not share files from infected device
+- Take detailed notes of what happened
+- IT Security will investigate and clean device
+
+9. MULTI-FACTOR AUTHENTICATION (MFA)
+------------------------------------
+MFA Requirement:
+- Mandatory for all company accounts
+- Required for VPN access
+- Required for cloud application access
+- Authentication apps: Microsoft Authenticator, Google Authenticator
+
+MFA Setup:
+1. Access IT Portal (https://ithelp.company.com)
+2. Go to "Security Settings" → "Enable MFA"
+3. Download and install authenticator app
+4. Scan QR code with your phone
+5. Save backup codes in secure location
+6. Confirm MFA is working with test login
+
+Backup Codes:
+- Generate 10 backup codes during MFA setup
+- Store in secure, offline location
+- Each code can be used only once
+- Request new codes if all used up
+- IT Support can reset MFA if locked out
+
+10. SUPPORT & TROUBLESHOOTING
+----------------------------
+IT Help Portal:
+- Website: https://ithelp.company.com
+- Available 24/7 for ticket submission
+- Self-service knowledge base with 500+ articles
+- Average response time: 2 hours for critical issues
+
+Support Contacts:
+- Email: support@company.com
+- Phone: ext. 5000 (during business hours)
+- Chat: Available in IT Portal (9 AM - 6 PM)
+- Escalations: manager@itdept.company.com
+
+Common Issues:
+- Password reset: Use IT Portal (instant)
+- VPN connection: Check client version, restart device
+- Email not syncing: Clear cache, re-add account
+- Printer issues: Add printer from IT Portal, install drivers
+- WiFi problems: Forget network, reconnect with new password
+
+Hardware Support:
+- Laptop repair: Submit device to IT Support
+- Monitor replacement: Available from IT stockroom
+- Keyboard/Mouse: Order through IT Portal
+- Repair turnaround: 3-5 business days
+- Replacement devices provided during repair
+
+11. REMOTE WORK SECURITY
+------------------------
+Home Office Setup:
+- Use company-provided WiFi if possible
+- Public WiFi requires VPN connection
+- Secure all devices when away from desk
+- Do not work from public locations with confidential data
+- Family members must not access company equipment
+
+Conference Call Security:
+- Mute microphone when not speaking
+- Disable camera when not in active discussion
+- Use video conferencing only through approved platforms
+- Record meetings only with explicit permission
+- Confidential calls in private rooms only
+
+12. IT ASSET TAGGING & INVENTORY
+--------------------------------
+Asset Tracking:
+- All devices tagged with asset ID
+- Inventory audit conducted annually
+- Lost/missing assets reported within 24 hours
+- Asset tag must remain on device
+- Removing asset tag results in disciplinary action
+
+Device Decommissioning:
+- Return all company devices upon termination
+- Data wiped using secure deletion methods
+- Device reset to factory settings
+- Asset tag removed by IT Support
+- Documentation provided for records

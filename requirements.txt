@@ -1,0 +1,20 @@
+Flask==3.0.0
+flask-session==0.5.0
+python-dotenv==1.0.0
+
+# For RAG Engine - Core dependencies
+sentence-transformers==2.2.2
+faiss-cpu==1.13.2
+torch==2.10.0
+
+# LLM & NLP
+transformers==4.40.0
+huggingface-hub==0.21.0
+
+# PDF Support (optional)
+pdfplumber==0.10.0
+
+# Utilities
+numpy>=2.0.0
+Werkzeug==3.0.0
+click>=8.1.3
